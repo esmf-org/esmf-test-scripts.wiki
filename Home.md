@@ -9,4 +9,4 @@ The Script can be found inside milestone1 directory .
 2. Then ` git clone git@github.com:esmf-org/esmf-test-scripts.git `
 3. Run ` python2.7 milestone1.py ` 
 
-Note : To verify data collection to a dummy repo , I'll add the CESM Core Team members to that repo .
+Note : To verify data collection to a dummy repo , I'll add the CESM Core Team members to that dummy repo .
