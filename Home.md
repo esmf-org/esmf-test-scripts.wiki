@@ -9,4 +9,4 @@ Python script to clone, build, run ESMF `make all_tests` and commit the result i
 3. Clone the test script repository using: ` git clone git@github.com:esmf-org/esmf-test-scripts.git `
 4. From the cloned directory run: ` cd milestone1 && python2.7 milestone1.py `
 
-Note: To verify data collection to a dummy repo, I'll add the ESMF Core Team members to that dummy repo .
+Note: To verify data collection to a dummy repo, I'll add the ESMF Core Team members to that dummy repo.
