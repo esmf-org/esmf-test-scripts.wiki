@@ -10,3 +10,14 @@ Python script to clone, build, run ESMF `make all_tests` and commit the result i
 4. From the cloned directory run: ` cd milestone1 && python2.7 milestone1.py `
 
 Note: To verify data collection to a dummy repo, I'll add the ESMF Core Team members to that dummy repo.
+
+### Successful Test Result will be to commit to repo_test
+
+` Ex. Snippet:
+   Cloning into 'repo_test'...
+   [master c2d7170]  Regression test result updated 2020-05-06 20:46:06
+   rewrite result1.txt (86%)
+   remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
+   To github.com:him-28/repo_test.git
+   9036e1b..c2d7170  master -> master
+`
