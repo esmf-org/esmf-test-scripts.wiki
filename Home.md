@@ -13,11 +13,6 @@ Note: To verify data collection to a dummy repo, I'll add the ESMF Core Team mem
 
 ### Successful Test Result will be to commit to repo_test
 
-` Ex. Snippet:
-   Cloning into 'repo_test'...
-   [master c2d7170]  Regression test result updated 2020-05-06 20:46:06
+`  Cloning into 'repo_test'...
    rewrite result1.txt (86%)
-   remote: Resolving deltas: 100% (2/2), completed with 2 local objects.
-   To github.com:him-28/repo_test.git
-   9036e1b..c2d7170  master -> master
 `
